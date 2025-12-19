@@ -1,0 +1,8 @@
+{
+  "name": "Flowera - Digital Flower & Emotion AI",
+  "description": "An innovative digital flower platform using Emotion AI to design personalized bouquets, QR Memory for digital attachments, and market insight layers.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
